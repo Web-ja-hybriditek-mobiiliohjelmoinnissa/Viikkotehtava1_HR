@@ -7,7 +7,8 @@ export default function App() {
 
   const normalized: string = ageText.replace(",", ".").trim();
   const ageNumber: number = Number(normalized);
-  const valid: boolean = normalized.length > 0 && !isNaN(ageNumber);
+ const valid: boolean = normalized.length > 0 && !isNaN(ageNumber) && ageNumber > 0;
+
 
   const max: number = 220 - (valid ? ageNumber : 0);
   const lower: number = valid ? max * 0.65 : 0;
