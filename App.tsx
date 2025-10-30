@@ -28,6 +28,8 @@ export default function App() {
 
       <Text style={styles.result}>Lower limit: {lower.toFixed(2)} bpm</Text>
       <Text style={styles.result}>Upper limit: {upper.toFixed(2)} bpm</Text>
+      <StatusBar style="auto" />
+      <></>
     </View>
   );
 }
